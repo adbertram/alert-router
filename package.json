@@ -1,0 +1,15 @@
+{
+  "name": "alert-router",
+  "version": "1.0.0",
+  "description": "Routes monitoring alerts to the channel for their severity.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
